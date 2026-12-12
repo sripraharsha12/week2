@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+</head>
+<body>
+
+    <main>
+        <h1>User Registration Form</h1>
+
+        <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+            
+            <!-- Personal Information Group -->
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required aria-required="true" placeholder="Enter your full name"><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required aria-required="true" placeholder="example@domain.com"><br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required aria-required="true"><br><br>
+
+                <!-- Gender Radio Buttons -->
+                <span>Gender:</span><br>
+                <input type="radio" id="male" name="gender" value="male" required aria-required="true">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label><br><br>
+
+                <!-- Country Dropdown -->
+                <label for="country">Country:</label><br>
+                <select id="country" name="country" required aria-required="true">
+                    <option value="">-- Select Your Country --</option>
+                    <option value="in">India</option>
+                    <option value="us">United States</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="ca">Canada</option>
+                    <option value="au">Australia</option>
+                </select><br><br>
+
+                <!-- Profile Photo Upload -->
+                <label for="photo">Profile Photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*" required aria-required="true">
+            </fieldset>
+
+            <br>
+
+            <!-- Account Security Group -->
+            <fieldset>
+                <legend>Account Security</legend>
+
+                <label for="password">Password (minimum 6 characters):</label><br>
+                <input type="password" id="password" name="password" minlength="6" required aria-required="true"><br><br>
+
+                <label for="confirm-password">Confirm Password:</label><br>
+                <input type="password" id="confirm-password" name="confirm-password" minlength="6" required aria-required="true">
+            </fieldset>
+
+            <br>
+
+            <!-- Skills Group -->
+            <fieldset>
+                <legend>Technical Skills</legend>
+
+                <input type="checkbox" id="html" name="skills" value="HTML">
+                <label for="html">HTML</label><br>
+
+                <input type="checkbox" id="css" name="skills" value="CSS">
+                <label for="css">CSS</label><br>
+
+                <input type="checkbox" id="js" name="skills" value="JavaScript">
+                <label for="js">JavaScript</label><br>
+
+                <input type="checkbox" id="python" name="skills" value="Python">
+                <label for="python">Python</label>
+            </fieldset>
+
+            <br>
+
+            <!-- Form Action Buttons -->
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </main>
+
+</body>
+</html>
